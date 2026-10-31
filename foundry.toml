@@ -11,6 +11,6 @@ optimizer = true
 optimizer_runs = 200
 
 # Hard Fork da EVM alvo
-emv_version = "cancun"
+evm_version = "cancun"
 
 # See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
